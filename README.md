@@ -134,12 +134,3 @@ Where real markets break these assumptions:
 
 None of this makes GBM useless — it's a deliberately simple starting point, wrong in specific, well-understood, and nameable ways.
 
-## Future Work
-
-- **Interactive live simulator** — a Streamlit app exposing S0, μ, σ, and T as sliders, redrawing the simulated fan and distribution in real time
-- **GARCH volatility modeling** — replacing GBM's fixed σ with a volatility process that updates based on recent price shocks
-- **Multi-stock backtesting** — running the train/test backtest across many tickers and time periods to measure calibration (does the real price fall inside the 90% range roughly 90% of the time, across many independent tests?)
-
-## Motivation
-
-Built as a structured, from-scratch deep dive into the statistics underlying quantitative finance — prioritizing understanding *why* each piece of the model works over simply producing a working script.
